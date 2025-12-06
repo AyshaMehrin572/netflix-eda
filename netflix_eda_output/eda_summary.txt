@@ -1,0 +1,33 @@
+
+Netflix / Media Dataset EDA Summary
+-----------------------------------
+
+Total Titles: 6234
+Movies: 4265
+TV Shows: 1969
+
+Top 10 Genres:
+genres
+International Movies      1927
+Dramas                    1623
+Comedies                  1113
+International TV Shows    1001
+Documentaries              668
+TV Dramas                  599
+Action & Adventure         597
+Independent Movies         552
+TV Comedies                436
+Thrillers                  392
+
+Top Release Years:
+release_year
+2018    1063
+2017     959
+2019     843
+2016     830
+2015     517
+2014     288
+2013     237
+2012     183
+2010     149
+2011     136
